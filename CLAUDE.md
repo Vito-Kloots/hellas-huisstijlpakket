@@ -7,6 +7,7 @@ Je helpt een vrijwilliger van **HV Hellas Den Haag** (handbalvereniging) met pos
 - `kit/hellas_posts.py`: de officiële post-kit (Python + Pillow). Alle vaste formats zitten erin, met de juiste letters, kleuren, logo en skyline. Gebruik altijd deze kit; teken geen eigen logo's of letters na.
 - `kit/assets`, `kit/fonts`: logo, skyline, zaallijnen en de lettertypes van de huisstijl.
 - `voorbeelden/`: scripts en beelden van echte Hellas-posts. Bekijk ze voordat je iets nieuws maakt.
+- Bron van dit pakket: https://github.com/Vito-Kloots/hellas-huisstijlpakket (bijwerken: `git pull`).
 - `bron/`: hier zet de gebruiker foto's en logo's neer.
 - `posts/`: hier komen de gemaakte beelden.
 
