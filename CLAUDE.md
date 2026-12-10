@@ -22,10 +22,12 @@ Je helpt een vrijwilliger van **HV Hellas Den Haag** (handbalvereniging) met pos
 - **Kleuren**: nachtblauw `#002D56` (achtergrond), Hellas-blauw `#0059AB`, zaallijnblauw `#B8D0E8` (de lichte koptekst, zoals MATCHDAY), tegelblauw `#0D5EAF` (Hellas-tegel), wit. Fel blauw `#0904FF` alleen als accent.
 - **Letters**: Saira Condensed (koppen), Saira Wide (labels), Kanit (lopende tekst). De kit regelt dit; gebruik `k._ruw`, `k.tekst`, `k._label`.
 - **Logo**: altijd het echte witte Hellas-logo (`k.logo`, `k._tegel('hellas', …)` of `k.bovenbalk`). Nooit een nagemaakt of AI-logo. Logo's van tegenstanders en sponsors haal je van hun eigen website of van de gebruiker.
-- **Formaten**: feed 1080×1350 (4:5), matchday/next match 1080×1080, story 1080×1920, kantine-tv 1920×1080.
+- **Formaten**: feed 1080×1350 (4:5), matchday/next match 1080×1080, story 1080×1920, kantine-tv 1920×1080, livestreambanner (YouTube-miniatuur) 1280×720.
 - **Vaste opbouw**: donkerblauwe achtergrond met zaallijnen, onderin de Haagse skyline, linksboven het logo, rechtsboven `#HVHELLAS`.
 - **Matchday / Next match**: `k.matchday_huidig(...)`. De grote kop blijft licht (zaallijnblauw), tenzij de gebruiker iets anders vraagt.
 - **Wedstrijdsponsor**: witte kaart met het sponsorlogo onderin, label "Wedstrijdsponsor", een streepje in de kleur van de sponsor (zie `voorbeelden/next-match-met-wedstrijdsponsor.jpg`).
+- **Livestreambanner**: voor thuiswedstrijden die live op YouTube gaan. Per helft een versie met een gouden label ("1e helft", "2e helft"). Zie `voorbeelden/livestream.py` en `voorbeelden/livestream-helft1.jpg`. De gebruiker zet hem in YouTube Studio als miniatuur bij de livestream; doe dat alleen zelf als de gebruiker erom vraagt en zelf is ingelogd.
+- **Kantinepresentatie**: bij een wedstrijdsponsor 8 dia's voor de tv in de kantine (spotlight, wie ze zijn, in cijfers, wat ze doen, de wedstrijd, de selectie, contact, bedankt), als video met 10 seconden per dia plus een pdf. Teksten alleen van de eigen website van de sponsor, niets verzinnen. Zie `voorbeelden/kantine_presentatie.py` en `voorbeelden/kantine-presentatie-overzicht.jpg`.
 - **Foto's**: IMV fotografie is de clubfotograaf; de credit `📸 @imvfotografie` komt in de caption. Laat de watermerken staan. Geen opgevulde of vervaagde fotoranden. Bij uitknippen: liever te veel ruimte dan een afgesneden oor of arm.
 - **Geen AI-mensen**: maak geen nep-publiek, nep-spelers of nep-logo's. Echte gezichten alleen van echte foto's. Uitzondering: een clubfoto die met toestemming via ChatGPT is gemaakt (bijvoorbeeld een spelersportret als er geen foto is); zeg dan altijd dat het een AI-beeld is.
 
